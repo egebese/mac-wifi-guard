@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
   <key>Label</key><string>com.n1wifi.autoheal</string>
-  <key>ProgramArguments</key><array><string>/usr/local/bin/wifi-autoheal.sh</string></array>
+  <key>ProgramArguments</key><array><string>/Library/PrivilegedHelperTools/wifi-autoheal.sh</string></array>
   <key>WatchPaths</key>
   <array>
     <string>/etc/resolv.conf</string>

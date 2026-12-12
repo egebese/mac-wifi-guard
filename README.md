@@ -138,7 +138,7 @@ rm -rf ~/Library/LaunchAgents/com.n1wifi.autoheal.menu.plist "$HOME/Applications
 
 ## Credits
 
-- **N1 Wi-Fi autoheal** is by **[Ryan-BeppuHome](https://github.com/Ryan-BeppuHome)** — [n1-wifi-autoheal](https://github.com/Ryan-BeppuHome/n1-wifi-autoheal) (MIT). The files in [`n1-autoheal/`](n1-autoheal) are copied unchanged from upstream commit [`9b79cfb`](https://github.com/Ryan-BeppuHome/n1-wifi-autoheal/commit/9b79cfba149bcaec24a3b7c792ad810596feaafd). The diagnosis (driver state, not radio state) and the fix are entirely theirs — go star it.
+- **N1 Wi-Fi autoheal** is by **[Ryan-BeppuHome](https://github.com/Ryan-BeppuHome)** — [n1-wifi-autoheal](https://github.com/Ryan-BeppuHome/n1-wifi-autoheal) (MIT). The files in [`n1-autoheal/`](n1-autoheal) are copied from upstream commit [`9b79cfb`](https://github.com/Ryan-BeppuHome/n1-wifi-autoheal/commit/9b79cfba149bcaec24a3b7c792ad810596feaafd), with one change: the daemon script installs to a root-only directory. The diagnosis (driver state, not radio state) and the fix are entirely theirs — go star it.
 - The AWDL latency issue has been documented by many people over the years; this repo just packages a guard and a toggle around it.
 
 ## License
